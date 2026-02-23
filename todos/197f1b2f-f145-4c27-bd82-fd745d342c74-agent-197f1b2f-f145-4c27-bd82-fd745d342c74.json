@@ -1,0 +1,22 @@
+[
+  {
+    "content": "检查项目配置文件",
+    "status": "completed",
+    "activeForm": "检查项目配置文件"
+  },
+  {
+    "content": "尝试运行抖音登录测试",
+    "status": "completed",
+    "activeForm": "尝试运行抖音登录测试"
+  },
+  {
+    "content": "测试评论爬取功能",
+    "status": "in_progress",
+    "activeForm": "正在测试评论爬取功能"
+  },
+  {
+    "content": "检查数据存储功能",
+    "status": "pending",
+    "activeForm": "检查数据存储功能"
+  }
+]

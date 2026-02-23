@@ -1,0 +1,42 @@
+[
+  {
+    "content": "Phase 3: 实现连续剧模式 (User Story 1)",
+    "status": "completed",
+    "activeForm": "实现连续剧模式基础架构"
+  },
+  {
+    "content": "Phase 4: 实现 Pro 会员体系 (User Story 2)",
+    "status": "pending",
+    "activeForm": "实现 Pro 会员体系"
+  },
+  {
+    "content": "Phase 5: 实现智能模板系统 (User Story 3)",
+    "status": "pending",
+    "activeForm": "实现智能模板系统"
+  },
+  {
+    "content": "Phase 6: 实现 UI/UX 改造 (User Story 4)",
+    "status": "pending",
+    "activeForm": "实现 UI/UX 改造"
+  },
+  {
+    "content": "Phase 7: 实现故事书架功能 (User Story 5)",
+    "status": "pending",
+    "activeForm": "实现故事书架功能"
+  },
+  {
+    "content": "Phase 8: 实现数据后台 (User Story 6)",
+    "status": "pending",
+    "activeForm": "实现数据后台"
+  },
+  {
+    "content": "Phase 9: 实现 iOS 原生 App (User Story 7)",
+    "status": "pending",
+    "activeForm": "实现 iOS App"
+  },
+  {
+    "content": "Phase 10: 文档和优化 (Polish)",
+    "status": "pending",
+    "activeForm": "完成文档和优化"
+  }
+]

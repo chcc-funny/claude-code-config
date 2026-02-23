@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Phase 1: Setup - 项目初始化和基础结构",
+    "status": "completed",
+    "activeForm": "执行 Phase 1: Setup"
+  },
+  {
+    "content": "Phase 2: Foundational - 核心基础设施",
+    "status": "completed",
+    "activeForm": "执行 Phase 2: Foundational"
+  },
+  {
+    "content": "Phase 3: User Story 1 - 连续剧模式 (MVP)",
+    "status": "pending",
+    "activeForm": "执行 Phase 3: User Story 1"
+  }
+]

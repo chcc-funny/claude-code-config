@@ -1,0 +1,57 @@
+[
+  {
+    "content": "重命名 webui.py → webui_legacy.py",
+    "status": "completed",
+    "activeForm": "重命名 webui.py → webui_legacy.py"
+  },
+  {
+    "content": "移动 API_DOCUMENTATION.md → archive/API_LEGACY.md",
+    "status": "completed",
+    "activeForm": "移动 API_DOCUMENTATION.md → archive/API_LEGACY.md"
+  },
+  {
+    "content": "创建 archive/README.md",
+    "status": "completed",
+    "activeForm": "创建 archive/README.md"
+  },
+  {
+    "content": "编辑 webui_legacy.py 添加顶部说明",
+    "status": "completed",
+    "activeForm": "编辑 webui_legacy.py 添加顶部说明"
+  },
+  {
+    "content": "编辑 pyproject.toml 删除CLI配置",
+    "status": "completed",
+    "activeForm": "编辑 pyproject.toml 删除CLI配置"
+  },
+  {
+    "content": "编辑 indextts/cli.py 添加弃用警告",
+    "status": "completed",
+    "activeForm": "编辑 indextts/cli.py 添加弃用警告"
+  },
+  {
+    "content": "验证 CLAUDE.md 内容一致性",
+    "status": "completed",
+    "activeForm": "验证 CLAUDE.md 内容一致性"
+  },
+  {
+    "content": "重写 README.md",
+    "status": "completed",
+    "activeForm": "重写 README.md"
+  },
+  {
+    "content": "更新 docs/README_zh.md",
+    "status": "pending",
+    "activeForm": "更新 docs/README_zh.md"
+  },
+  {
+    "content": "精简 examples/ 目录",
+    "status": "completed",
+    "activeForm": "精简 examples/ 目录"
+  },
+  {
+    "content": "更新 REFACTORING_PROGRESS.md",
+    "status": "completed",
+    "activeForm": "更新 REFACTORING_PROGRESS.md"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "content": "启动 WebUI-Pro 后端服务 (FastAPI)",
+    "status": "completed",
+    "activeForm": "正在启动 WebUI-Pro 后端服务"
+  },
+  {
+    "content": "启动 WebUI-Pro 前端服务 (React)",
+    "status": "completed",
+    "activeForm": "正在启动 WebUI-Pro 前端服务"
+  },
+  {
+    "content": "使用 Chrome DevTools 访问前端界面",
+    "status": "completed",
+    "activeForm": "正在使用 Chrome DevTools 访问前端界面"
+  },
+  {
+    "content": "测试 TTS 生成功能",
+    "status": "in_progress",
+    "activeForm": "正在测试 TTS 生成功能"
+  },
+  {
+    "content": "测试角色音色库功能",
+    "status": "pending",
+    "activeForm": "正在测试角色音色库功能"
+  },
+  {
+    "content": "测试 A/B 对比功能",
+    "status": "pending",
+    "activeForm": "正在测试 A/B 对比功能"
+  },
+  {
+    "content": "测试历史记录功能",
+    "status": "pending",
+    "activeForm": "正在测试历史记录功能"
+  },
+  {
+    "content": "运行 TTS 引擎回归测试",
+    "status": "pending",
+    "activeForm": "正在运行 TTS 引擎回归测试"
+  },
+  {
+    "content": "验证文档中的命令和流程",
+    "status": "pending",
+    "activeForm": "正在验证文档中的命令和流程"
+  },
+  {
+    "content": "更新 REFACTORING_PROGRESS.md",
+    "status": "pending",
+    "activeForm": "正在更新重构进度文档"
+  }
+]

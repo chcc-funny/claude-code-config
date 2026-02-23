@@ -1,0 +1,257 @@
+.claude/skills/unicloud/references/ai.md:77:文件路径 uniCloud/cloudfunctions/common/uni-config-center/uni-ai-chat/config.json
+.claude/skills/unicloud/references/ai.md:123:错误信息："Wx0e203209e27b1e66 插件未授权使用 添加插住(env: Windows,mp,1.06.2303060；1ib: 2.31.1)" 请参考文档：uni-ad微信小程序广告开通指南
+.claude/skills/unicloud/references/ai.md:159:│   │   │   ├── uni-config-center          uniCloud 配置中心
+.claude/skills/unicloud/references/ai.md:161:│   │   │   │   │   └── config.json        广告信息配置
+.claude/skills/unicloud/references/ai.md:163:│   │   │   │   │   └── config.json        ai对话项目配置文件详情查看
+.claude/skills/unicloud/references/ai.md:165:│   │   │   │   │   ├── config.json        身份信息配置文件
+.claude/skills/unicloud/references/ai.md:195:├─ config.js                                项目配置文件
+.claude/skills/unicloud/references/ai.md:206:const uniAiChatConfig = require('uni-config-center')({
+.claude/skills/unicloud/references/ai.md:208:}).config()
+.claude/skills/unicloud/references/ai.md:260:不基于unicloud的项目，需要根据文档 提供获取临时鉴权 token 接口。并配置到/uni_modules/uni-ai-x/config.uts，bailian -> getToken 内
+.claude/skills/unicloud/references/ai.md:329:├── config.uts                     // 插件配置文件
+.claude/skills/unicloud/references/cloud_functions.md:93:步骤一：在uni-config-center中创建配置文件
+.claude/skills/unicloud/references/cloud_functions.md:95:为了升级到uni-sec-check的V2版本，您需要在uni-config-center中创建uni-id目录，并创建config.json配置文件。如果该文件已经存在，请忽略此步骤。
+.claude/skills/unicloud/references/cloud_functions.md:97:配置文件的路径为uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json。
+.claude/skills/unicloud/references/cloud_functions.md:555:node版本可以在云函数的package.json文件的cloudfunction-config->runtime字段进行配置，详情参考：云函数package.json
+.claude/skills/unicloud/references/cloud_functions.md:633:其中cloudfunction-config字段是云函数配置，支持的配置如下
+.claude/skills/unicloud/references/cloud_functions.md:663:当在云函数package.json内的cloudfunction-config内配置了keepRunningAfterReturn: false时，可以改变腾讯云nodejs12的表现，云函数return之后将不再继续执行，未断开的长连接也不会增加云函数实际运行时间，云函数return后长连接也不会被中断，简单来说其表现和腾讯云nodejs8一致。
+.claude/skills/unicloud/references/cloud_functions.md:669:由于redis需要和服务器建立连接，此连接会阻止云函数结束执行。如果没有云函数return之后还需要继续执行的需求，可以简单的在cloudfunction-config内配置keepRunningAfterReturn: false。这样redis的连接并不会中断，下次请求来时依然可以使用之前建立的连接。
+.claude/skills/unicloud/references/cloud_functions.md:681:不再使用cloudfunctions_init.json，内容被分散到每个云函数的package.json的cloudfunction-config字段下
+.claude/skills/unicloud/references/cloud_functions.md:687:cloudfunction-config说明如下
+.claude/skills/unicloud/references/cloud_functions.md:1233:node版本可以在云函数的package.json文件的cloudfunction-config->runtime字段进行配置，详情参考：云函数package.json
+.claude/skills/unicloud/references/cloud_functions.md:1311:其中cloudfunction-config字段是云函数配置，支持的配置如下
+.claude/skills/unicloud/references/cloud_functions.md:1341:当在云函数package.json内的cloudfunction-config内配置了keepRunningAfterReturn: false时，可以改变腾讯云nodejs12的表现，云函数return之后将不再继续执行，未断开的长连接也不会增加云函数实际运行时间，云函数return后长连接也不会被中断，简单来说其表现和腾讯云nodejs8一致。
+.claude/skills/unicloud/references/cloud_functions.md:1347:由于redis需要和服务器建立连接，此连接会阻止云函数结束执行。如果没有云函数return之后还需要继续执行的需求，可以简单的在cloudfunction-config内配置keepRunningAfterReturn: false。这样redis的连接并不会中断，下次请求来时依然可以使用之前建立的连接。
+.claude/skills/unicloud/references/cloud_functions.md:1359:不再使用cloudfunctions_init.json，内容被分散到每个云函数的package.json的cloudfunction-config字段下
+.claude/skills/unicloud/references/cloud_functions.md:1365:cloudfunction-config说明如下
+.claude/skills/unicloud/references/cloud_functions.md:4048:defaultValue/forceDefaultValue内可以使用固定值，还可以使用预置变量$env，形式如下：
+.claude/skills/unicloud/references/cloud_functions.md:4396:forceDefaultValue属于数据校验的范畴，在数据写入时生效，但是如果配置forceDefaultValue为{"$env": "uid"}也会进行用户身份的校验，未登录用户不可插入数据。
+.claude/skills/unicloud/references/cloud_functions.md:4398:例如在news表新增一条记录，权限需求是“未登录用户不能创建新闻”，其实不需要在news表的create权限里写auth.uid != null。只需把news表的uid字段的forceDefaultValue设为"$env": "uid"，create权限配置为true即可，未登录用户自然无法创建。当然实际使用时你可能需要更复杂的权限，直接使用true作为权限规则时务必注意
+.claude/skills/unicloud/references/cloud_functions.md:4539:  - # uni-pay的uni-config-center配置
+.claude/skills/unicloud/references/cloud_functions.md:4542:- # uni-pay的config-center配置
+.claude/skills/unicloud/references/cloud_functions.md:4574:uni-pay云端一体模板，包含前端页面、云对象、云端公共模块、uni-config-center配置、opendb数据表等内容。以及内置于uni-admin的支付统计报表。
+.claude/skills/unicloud/references/cloud_functions.md:4580:支付配置不在插件目录中，统一存放在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js 查看支付配置介绍
+.claude/skills/unicloud/references/cloud_functions.md:4590:配置文件在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js
+.claude/skills/unicloud/references/cloud_functions.md:4650:配置文件在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js
+.claude/skills/unicloud/references/cloud_functions.md:4656:配置文件在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js
+.claude/skills/unicloud/references/cloud_functions.md:4660:配置文件在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js
+.claude/skills/unicloud/references/cloud_functions.md:4766:当然，你也可以修改uni-pay-co/config/permission.js这个文件内的权限规则。
+.claude/skills/unicloud/references/cloud_functions.md:4846:当用自定义域名时，还需要在项目根目录添加 vue.config.js 文件，内容如下：
+.claude/skills/unicloud/references/cloud_functions.md:4897:│        │            ├─config                        配置
+.claude/skills/unicloud/references/cloud_functions.md:4936:│        │            ├─config                        配置
+.claude/skills/unicloud/references/cloud_functions.md:5436:"cloudfunction-config": {
+.claude/skills/unicloud/references/cloud_functions.md:5444:"cloudfunction-config": {
+.claude/skills/unicloud/references/cloud_functions.md:5452:"cloudfunction-config": {
+.claude/skills/unicloud/references/cloud_functions.md:5460:"cloudfunction-config": {
+.claude/skills/unicloud/references/cloud_functions.md:5778:uni-id-co是uni-id-pages的核心云对象，包含了诸多用户相关的接口。作为uni-id体系的一部分，uni-id-co也使用uni-id的配置文件（cloudfunctions/common/uni-config-center/uni-id/config.json）。目前此云对象依赖了一些客户端信息，不支持被其他云函数/云对象调用。已支持url化调用，参考：uni-id-co url化
+.claude/skills/unicloud/references/cloud_functions.md:5994:服务端uni-id的密钥信息统一在uni-config-center中配置，路径：uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json 以下简称：uni-id配置文件，完整的配置信息详情查看
+.claude/skills/unicloud/references/cloud_functions.md:6071:├─config 					// 配置
+.claude/skills/unicloud/references/cloud_functions.md:6084:├─config 					// 配置
+.claude/skills/unicloud/references/cloud_functions.md:6596:    // config: {} // 完整uni-id配置信息，使用config.json进行配置时无需传此参数
+.claude/skills/unicloud/references/cloud_functions.md:6630:    // config: {} // 完整uni-id配置信息，使用config.json进行配置时无需传此参数
+.claude/skills/unicloud/references/cloud_functions.md:6892:在uniCloud/cloudfunctions/common/uni-config-center下创建uni-jql-cache-redis.json文件（注意此文件是标准json格式，不支持注释）
+.claude/skills/unicloud/references/cloud_functions.md:6894:如未安装uni-config-center，请在插件市场导入，插件地址：uni-config-center
+.claude/skills/unicloud/references/cloud_functions.md:7967:  env: cloud.DYNAMIC_CURRENT_ENV
+.claude/skills/unicloud/references/cloud_functions.md:7977:    "envId": "test-f0b102",
+.claude/skills/unicloud/references/cloud_functions.md:8010:  env: cloud.DYNAMIC_CURRENT_ENV
+.claude/skills/unicloud/references/cloud_functions.md:8020:    "envId": "test-f0b102",
+.claude/skills/unicloud/references/cloud_functions.md:8242:defaultValue/forceDefaultValue内可以使用固定值，还可以使用预置变量$env，形式如下：
+.claude/skills/unicloud/references/cloud_functions.md:8590:forceDefaultValue属于数据校验的范畴，在数据写入时生效，但是如果配置forceDefaultValue为{"$env": "uid"}也会进行用户身份的校验，未登录用户不可插入数据。
+.claude/skills/unicloud/references/cloud_functions.md:8592:例如在news表新增一条记录，权限需求是“未登录用户不能创建新闻”，其实不需要在news表的create权限里写auth.uid != null。只需把news表的uid字段的forceDefaultValue设为"$env": "uid"，create权限配置为true即可，未登录用户自然无法创建。当然实际使用时你可能需要更复杂的权限，直接使用true作为权限规则时务必注意
+.claude/skills/unicloud/references/cloud_functions.md:9254:key的配置文件：/uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/uni-map/config.js
+.claude/skills/unicloud/references/cloud_functions.md:9260:key的配置文件：/uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/uni-map/config.js
+.claude/skills/unicloud/references/cloud_functions.md:9470:登陆微信公众平台https://mp.weixin.qq.com/ ，获取微信小程序的固定凭据 appid 和 secret，配置到 uni-id-config
+.claude/skills/unicloud/references/cloud_functions.md:9498:uni-open-bridge-common仍依赖uni-id的配置获取微信小程序appid，如何配置请参考：uni-id config
+.claude/skills/unicloud/references/cloud_functions.md:9588:// uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json
+.claude/skills/unicloud/references/cloud_functions.md:9605:// uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json
+.claude/skills/unicloud/references/cloud_functions.md:9622:// uniCloud/cloudfunctions/common/uni-config-center/uni-open-bridge/config.json
+.claude/skills/unicloud/references/cloud_functions.md:9625:    "__UNI__xxxxxx": { // dcloudAppid, 需要和 `uni-config-center` uni-id中的配置一致
+.claude/skills/unicloud/references/cloud_functions.md:9639:// uniCloud/cloudfunctions/common/uni-config-center/uni-open-bridge/config.json
+.claude/skills/unicloud/references/cloud_functions.md:9642:    "__UNI__xxxxxx": { // dcloudAppid, 需要和 `uni-config-center` uni-id中的配置一致
+.claude/skills/unicloud/references/cloud_functions.md:10200:where内还支持使用云端环境变量，详情参考：云端环境变量
+.claude/skills/unicloud/references/cloud_functions.md:11269:内置依赖：目前schema扩展依赖了uni-id或uni-id-common，uni-id 3.0.7及以上版本又依赖了uni-config-center，这两个公共模块是可以在触发器内直接使用的。如果所在服务空间开通了redis，schema扩展内可直接使用redis扩展。
+.claude/skills/unicloud/references/cloud_functions.md:11687:实人认证配置文件路径：uniCloud/cloudfunctions/common/uni-config-center/uni-frv-external-co/config.json
+.claude/skills/unicloud/references/cloud_functions.md:11933:    "configurations": [
+.claude/skills/unicloud/references/cloud_functions.md:11956:    "configurations": [
+.claude/skills/unicloud/references/getting_started.md:368:路径：/uni_modules/uni-id-pages/config.js
+.claude/skills/unicloud/references/getting_started.md:431:│        │            ├─config                        配置
+.claude/skills/unicloud/references/getting_started.md:486:│        ├─config.js                                  uni-id-pages的配置文件
+.claude/skills/unicloud/references/cloud_database.md:65:示例: 在项目根目录创建：vite.config.js，内容如下：
+.claude/skills/unicloud/references/cloud_database.md:117:路径：/uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/uni-im/config.json
+.claude/skills/unicloud/references/cloud_database.md:129:配置路径：uniCloud/cloudfunctions/common/uni-config-center/uni-im/config.json
+.claude/skills/unicloud/references/cloud_database.md:425:在 uni-config-center/uni-map/config.js 中进行配置。（没有配置文件就新建）
+.claude/skills/unicloud/references/cloud_database.md:3021:配置文件：uniCloud/cloudfunctions/uni-ad-admin-receiver/config/config.json
+.claude/skills/unicloud/references/cloud_database.md:3027:注意：secret是数据同步过程中的加密秘钥，务必和uniCloud/cloudfunctions/uni-ad-admin-receiver/config/config.json文件中配置的scrert保持一致。
+.claude/skills/unicloud/references/uni_id.md:17:- # config.json的说明
+.claude/skills/unicloud/references/uni_id.md:75:uni-id的云端配置文件在uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json中。
+.claude/skills/unicloud/references/uni_id.md:81:！！！重要！！！ passwordSecret与tokenSecret十分重要，切记妥善保存（不要直接使用下面示例中的passwordSecret与tokenSecret）。修改passwordSecret会导致老用户使用密码无法登录，修改tokenSecret会导致所有已经下发的token失效。如果重新导入uni-id切勿直接覆盖config.json相关配置
+.claude/skills/unicloud/references/uni_id.md:103:如果配置文件中使用的客户端平台和客户端不一致会出现Client platform is app, but app-plus was found in config.这种提示，按照下面文档配置preferedAppPlatform后即可正常使用。
+.claude/skills/unicloud/references/uni_id.md:115:如果配置文件中使用的客户端平台和客户端不一致会出现Client platform is web, but h5 was found in config.这种提示，按照下面文档配置preferedWebPlatform后即可正常使用。
+.claude/skills/unicloud/references/uni_id.md:167:自uni-id 3.0.0起，支持在token内缓存用户的角色权限，默认开启此功能，各登录接口的needPermission参数不再生效。如需关闭请在config内配置"removePermissionAndRoleFromToken": true。详情参考：缓存角色权限。
+.claude/skills/unicloud/references/uni_id.md:203:password入库时会自动进行一次sha1加密，不明文存储密码。这是一种单向不可逆加密方式，强度高于md5，密钥是开发者在config.json里自行配置的passwordSecret。
+.claude/skills/unicloud/references/uni_id.md:237:uni-id 3.0.0起，默认情况下不再查库校验token，角色权限将被缓存在token中，此举能减少或消除checkToken的查库次数（有效节省费用、减少响应时间）。 如需关闭此行为需在config内配置removePermissionAndRoleFromToken:true。
+.claude/skills/unicloud/references/uni_id.md:315:此接口仅适用于不希望使用config.json初始化而是希望通过js的方式传入配置的情况，多数情况下不推荐使用。如果你要使用clientDB，且必须要用这种方式初始化uni-id，必须在uni-id的config.json内也写上同样的配置。
+.claude/skills/unicloud/references/uni_id.md:317:InitOptions格式与config.json 完全相同
+.claude/skills/unicloud/references/uni_id.md:355:需在开发者控制台 开通一键登录并在config.json内配置univerify相关信息
+.claude/skills/unicloud/references/uni_id.md:511:由于uni-id提供了多种传入配置的方式config.json、uniID.createInstance、uniID.init（已不推荐使用），开发者在使用插件作者或者其他人开发的功能时容易搞错到底在哪进行配置。可以使用此接口查看实际使用的配置文件内容，方便开发调试
+.claude/skills/unicloud/references/uni_id.md:549:在config.json内配置了autoSetInviteCode: true则在用户注册时会自动给设置不重复的6位邀请码，如果不希望使用自动设置的邀请码可以自行传入myInviteCode参数来设置邀请码，需要注意的是要保证邀请码唯一。
+.claude/skills/unicloud/references/uni_id.md:551:在config.json内配置了forceInviteCode: true则只有使用邀请码才可以注册（仅手机号+验证码注册方式支持）。
+.claude/skills/unicloud/references/uni_id.md:563:在config.json内修改passwordSecret会导致历史用户无法通过密码登录。但是某些情况下有些应用有修改passwordSecret的需求，例如刚开始使用uni-id时没有自定义passwordSecret，后续需要修改，此时可以使用uni-id 2.0.1版本新增的修改passwordSecret功能。（注意：2.0.1版本验证码表名调整为了opendb-verify-codes）
+.claude/skills/unicloud/references/uni_id.md:569:如果在上面基础上再修改passwordSecret为1q2w3e4r5t,config.json调整如下
+.claude/skills/unicloud/references/uni_id.md:571:!!!注意只有在数据库内完全没有使用某个版本（password_secret_version字段表示了用户密钥版本）密钥的用户才可以将此密钥从config.json内去除。没有password_secret_version的用户使用的是最旧版本的passwordSecret，如果存在这样的用户对应的passwordSecret也不可去除。
+.claude/skills/unicloud/references/uni_id.md:583:自uni-id 3.0.0起，支持在token内缓存用户的角色权限，默认开启此功能，各登录接口的needPermission参数不再生效。如需关闭请在config内配置"removePermissionAndRoleFromToken": true。
+.claude/skills/unicloud/references/uni_id.md:591:uni-id 3.0.7及以上版本，且需要使用uni-config-center
+.claude/skills/unicloud/references/uni_id.md:595:在uni-config-center模块内的uni-id插件内创建custom-token.js内容如下：
+.claude/skills/unicloud/references/uni_id.md:601:新增于uni-id 3.3.10，此功能依赖于[uni-config-center]
+.claude/skills/unicloud/references/uni_id.md:603:在cloudfunctions/common/uni-config-center/uni-id/lang/目录下创建index.js，内容示例如下：
+.claude/skills/unicloud/references/uni_id.md:623:uni-id的config.json支持配置为数组，每项都是一个完整的配置，对不同的配置使用dcloudAppid字段进行区分（此字段与项目内的manifest.json里面的DCloud AppId一致），uni-id会自动根据客户端的appid来判断该使用哪套配置。如果使用云函数url化请参考：云函数Url化时使用
+.claude/skills/unicloud/references/uni_id.md:657:从插件市场导入支持uni_modules的uni-id，会自动安装依赖的uni-config-center到uni_modules内。如果此前并没有使用uni-config-center可以直接将uni-id的config.json移至uni-config-center/uni-id/config.json即可（可以参照插件市场的uni-id示例项目）
+.claude/skills/unicloud/references/uni_id.md:913:把h5端用户引流到APP端，是一个非常实用的功能。相对于h5，APP端有更高的用户留存和更好的产品体验。 uni-starter集成了这个功能，你只需直接在项目根目录/uni-starter.config.js的"h5"->"openApp"中配置相关内容，即可开启全局悬浮的下载引导。 这也是一个演示开发者如何在h5端做全局悬浮块的例子。你也可以在/common/openApp.js中修改他的样式等代码等，注意它只支持原生js语法。
+.claude/skills/unicloud/references/uni_id.md:925:控制调试模式 配置路径：uni-starter/uni-starter.config.js 云对象请求fail时，开启调试模式将以showModal的模式弹出真实错误信息。关闭调试模式，则以showToast的模式模糊提示（弹出系统错误请稍后再试！）
+.claude/skills/unicloud/references/uni_id.md:935:uni-starter支持多语言国际化，默认关闭，可以在uni-starter.config.js->i18n->enable中配置。
+.claude/skills/unicloud/references/uni_id.md:943:uni-starter提供了uni-starter.config.js，可配置选择登录注册方式及优先级等，可指定该应用是否强制登录才能进入某个页面。配置项内容如下：
+.claude/skills/unicloud/references/uni_id.md:1345:- # 云端配置config.json的说明
+.claude/skills/unicloud/references/uni_id.md:1393:uni-id在云端有很多配置，比如密码加密秘钥、短信和微信登录的appsecret等等。在uni-config-center下的uni-id目录下的config.json里存放着这些配置。
+.claude/skills/unicloud/references/uni_id.md:1421:uni-id云端的配置是依赖uni-config-center公用模块的，在工程目录uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json。（如未安装uni-config-center需安装，如缺少目录需手动创建）
+.claude/skills/unicloud/references/uni_id.md:1431:申请开通相关服务后，需要把配置信息填写在云端配置文件config.json中。
+.claude/skills/unicloud/references/uni_id.md:1439:云端的config.json还有各种配置，详见下个章节。前端的配置请参考uni-id-pages的文档。
+.claude/skills/unicloud/references/uni_id.md:1441:uni-id的云端配置文件在uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json中。
+.claude/skills/unicloud/references/uni_id.md:1443:！！！重要！！！ passwordSecret与tokenSecret十分重要，切记妥善保存（不要直接使用下面示例中的passwordSecret与tokenSecret）。修改passwordSecret会导致老用户使用密码无法登录，修改tokenSecret会导致所有已经下发的token失效。如果重新导入uni-id切勿直接覆盖config.json相关配置
+.claude/skills/unicloud/references/uni_id.md:1471:在传统开发下，客户端和服务器各自需要为了token做很多事情。在uni云端一体下，开发者无需操心，只需要在uni-id云端config.json中配置好token的secret和有效期即可。剩余的工作都被自动处理了。
+.claude/skills/unicloud/references/uni_id.md:1477:包括token快到期时的自动续期，开发者只需在config.json中配置好临近多久自动续期，续期的代码也无需开发者编写，框架已经内置。
+.claude/skills/unicloud/references/uni_id.md:1479:注：不同平台的token有效期一般不一样，app有效期较长，web有效期较短。每个平台的有效期都可以单独在config.json里配置。
+.claude/skills/unicloud/references/uni_id.md:1611:uni-id的config.json支持配置为数组，每项都是一个完整的配置，对不同的配置使用dcloudAppid字段进行区分（此字段与项目内的manifest.json里面的DCloud AppId一致）， uni-id会自动根据客户端的appid来判断该使用哪套配置。
+.claude/skills/unicloud/references/uni_id.md:1629:在config.json（uniCloud/cloudfuntions/common/uni-config-center/uni-id/config.json，以下config.json均指此文件）内配置了autoSetInviteCode: true则在用户注册时会自动给设置不重复的6位邀请码
+.claude/skills/unicloud/references/uni_id.md:1631:在config.json内配置了forceInviteCode: true则只有使用邀请码才可以注册。
+.claude/skills/unicloud/references/uni_id.md:1637:在config.json内修改passwordSecret会导致历史用户无法通过密码登录。但是某些情况下有些应用有修改passwordSecret的需求，例如刚开始使用uni-id时没有自定义passwordSecret，后续需要修改，此时可以使用uni-id 2.0.1版本新增的修改passwordSecret功能。（注意：2.0.1版本验证码表名调整为了opendb-verify-codes）
+.claude/skills/unicloud/references/uni_id.md:1643:如果在上面基础上再修改passwordSecret为1q2w3e4r5t,config.json调整如下
+.claude/skills/unicloud/references/uni_id.md:1645:!!!注意只有在数据库内完全没有使用某个版本（password_secret_version字段表示了用户密钥版本）密钥的用户才可以将此密钥从config.json内去除。没有password_secret_version的用户使用的是最旧版本的passwordSecret，如果存在这样的用户对应的passwordSecret也不可去除。
+.claude/skills/unicloud/references/uni_id.md:1665:在uni-config-center模块内的uni-id插件内创建custom-token.js内容如下：
+.claude/skills/unicloud/references/uni_id.md:1671:在cloudfunctions/common/uni-config-center/uni-id/lang/目录下创建index.js，内容示例如下：
+.claude/skills/unicloud/references/uni_id.md:1695:uni-id钩子函数需要在uni-config-center内配置。在uni-config-center/uni-id下创建hooks目录并在其内创建index.js内容如下
+.claude/skills/unicloud/references/uni_id.md:1707:在 uni-config-center/uni-id/config.json 中配置， uni-id/config.json说明
+.claude/skills/unicloud/references/uni_id.md:1711:适用于 uni-id-pages@1.0.28 以下版本， 首先确认 uni-config-center/uni-id/config.json 中 passwordSecret 字段类型
+.claude/skills/unicloud/references/uni_id.md:1723:首先在 uni-config-center/uni-id/config.json 中增加自定义密码类型 custom
+.claude/skills/unicloud/references/uni_id.md:1727:在 uni-config-center/uni-id/custom-password.js文件（没有请手动创建）中创建加密与验证方法即可。
+.claude/skills/unicloud/references/uni_id.md:1735:首先在uni-config-center/uni-id/config.json文件中创建自定义类型的paswordSecret，如下：
+.claude/skills/unicloud/references/uni_id.md:1739:在 uni-config-center/uni-id/custom-password.js 文件（不存在请手动创建）中创建 verifyPassword 函数验证之前用户密码。
+.claude/skills/unicloud/references/uni_id.md:1775:实名认证相关配置项如下，配置文件路径uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json，详细的uni-id配置文件参考
+.claude/skills/unicloud/references/uni_id.md:1779:由于加密密钥sensitiveInfoEncryptSecret来源于config.json配置文件，强烈建议更换为自定义的字符串，不要使用默认的密钥。 密钥长度需要是32位的字符串。
+.claude/skills/unicloud/references/uni_id.md:2363:- # 云端配置config.json的说明
+.claude/skills/unicloud/references/uni_id.md:2411:uni-id在云端有很多配置，比如密码加密秘钥、短信和微信登录的appsecret等等。在uni-config-center下的uni-id目录下的config.json里存放着这些配置。
+.claude/skills/unicloud/references/uni_id.md:2439:uni-id云端的配置是依赖uni-config-center公用模块的，在工程目录uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json。（如未安装uni-config-center需安装，如缺少目录需手动创建）
+.claude/skills/unicloud/references/uni_id.md:2449:申请开通相关服务后，需要把配置信息填写在云端配置文件config.json中。
+.claude/skills/unicloud/references/uni_id.md:2457:云端的config.json还有各种配置，详见下个章节。前端的配置请参考uni-id-pages的文档。
+.claude/skills/unicloud/references/uni_id.md:2459:uni-id的云端配置文件在uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json中。
+.claude/skills/unicloud/references/uni_id.md:2461:！！！重要！！！ passwordSecret与tokenSecret十分重要，切记妥善保存（不要直接使用下面示例中的passwordSecret与tokenSecret）。修改passwordSecret会导致老用户使用密码无法登录，修改tokenSecret会导致所有已经下发的token失效。如果重新导入uni-id切勿直接覆盖config.json相关配置
+.claude/skills/unicloud/references/uni_id.md:2489:在传统开发下，客户端和服务器各自需要为了token做很多事情。在uni云端一体下，开发者无需操心，只需要在uni-id云端config.json中配置好token的secret和有效期即可。剩余的工作都被自动处理了。
+.claude/skills/unicloud/references/uni_id.md:2495:包括token快到期时的自动续期，开发者只需在config.json中配置好临近多久自动续期，续期的代码也无需开发者编写，框架已经内置。
+.claude/skills/unicloud/references/uni_id.md:2497:注：不同平台的token有效期一般不一样，app有效期较长，web有效期较短。每个平台的有效期都可以单独在config.json里配置。
+.claude/skills/unicloud/references/uni_id.md:2629:uni-id的config.json支持配置为数组，每项都是一个完整的配置，对不同的配置使用dcloudAppid字段进行区分（此字段与项目内的manifest.json里面的DCloud AppId一致）， uni-id会自动根据客户端的appid来判断该使用哪套配置。
+.claude/skills/unicloud/references/uni_id.md:2647:在config.json（uniCloud/cloudfuntions/common/uni-config-center/uni-id/config.json，以下config.json均指此文件）内配置了autoSetInviteCode: true则在用户注册时会自动给设置不重复的6位邀请码
+.claude/skills/unicloud/references/uni_id.md:2649:在config.json内配置了forceInviteCode: true则只有使用邀请码才可以注册。
+.claude/skills/unicloud/references/uni_id.md:2655:在config.json内修改passwordSecret会导致历史用户无法通过密码登录。但是某些情况下有些应用有修改passwordSecret的需求，例如刚开始使用uni-id时没有自定义passwordSecret，后续需要修改，此时可以使用uni-id 2.0.1版本新增的修改passwordSecret功能。（注意：2.0.1版本验证码表名调整为了opendb-verify-codes）
+.claude/skills/unicloud/references/uni_id.md:2661:如果在上面基础上再修改passwordSecret为1q2w3e4r5t,config.json调整如下
+.claude/skills/unicloud/references/uni_id.md:2663:!!!注意只有在数据库内完全没有使用某个版本（password_secret_version字段表示了用户密钥版本）密钥的用户才可以将此密钥从config.json内去除。没有password_secret_version的用户使用的是最旧版本的passwordSecret，如果存在这样的用户对应的passwordSecret也不可去除。
+.claude/skills/unicloud/references/uni_id.md:2683:在uni-config-center模块内的uni-id插件内创建custom-token.js内容如下：
+.claude/skills/unicloud/references/uni_id.md:2689:在cloudfunctions/common/uni-config-center/uni-id/lang/目录下创建index.js，内容示例如下：
+.claude/skills/unicloud/references/uni_id.md:2713:uni-id钩子函数需要在uni-config-center内配置。在uni-config-center/uni-id下创建hooks目录并在其内创建index.js内容如下
+.claude/skills/unicloud/references/uni_id.md:2725:在 uni-config-center/uni-id/config.json 中配置， uni-id/config.json说明
+.claude/skills/unicloud/references/uni_id.md:2729:适用于 uni-id-pages@1.0.28 以下版本， 首先确认 uni-config-center/uni-id/config.json 中 passwordSecret 字段类型
+.claude/skills/unicloud/references/uni_id.md:2741:首先在 uni-config-center/uni-id/config.json 中增加自定义密码类型 custom
+.claude/skills/unicloud/references/uni_id.md:2745:在 uni-config-center/uni-id/custom-password.js文件（没有请手动创建）中创建加密与验证方法即可。
+.claude/skills/unicloud/references/uni_id.md:2753:首先在uni-config-center/uni-id/config.json文件中创建自定义类型的paswordSecret，如下：
+.claude/skills/unicloud/references/uni_id.md:2757:在 uni-config-center/uni-id/custom-password.js 文件（不存在请手动创建）中创建 verifyPassword 函数验证之前用户密码。
+.claude/skills/unicloud/references/uni_id.md:2793:实名认证相关配置项如下，配置文件路径uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json，详细的uni-id配置文件参考
+.claude/skills/unicloud/references/uni_id.md:2797:由于加密密钥sensitiveInfoEncryptSecret来源于config.json配置文件，强烈建议更换为自定义的字符串，不要使用默认的密钥。 密钥长度需要是32位的字符串。
+.claude/skills/unicloud/references/uni_id.md:3344:用法：uniCloud.config.provider
+.claude/skills/unicloud/references/uni_id.md:3470:路径：/uni_modules/uni-id-pages-x/config.uts
+.claude/skills/unicloud/references/uni_id.md:3517:│        │            ├─config                        配置
+.claude/skills/unicloud/references/uni_id.md:3541:│		     ├── config.uts                               【重要】配置文件
+.claude/skills/unicloud/references/admin.md:632:在 uni-config-center/uni-map/config.js 中进行配置。（没有配置文件和目录就新建目录和文件）
+.claude/skills/unicloud/references/admin.md:1114:修改项目根目录的 admin.config.js 文件，添加以下内容，注意：value 的值需要与 $themes 中新增主题的键值保持一致：
+.claude/skills/unicloud/references/admin.md:1140:顶部窗口默认在左侧展示系统 Logo、右侧显示导航链接，效果如上图。展示内容可通过项目根目录下的admin.config.js文件进行配置，如下为示例：
+.claude/skills/unicloud/references/admin.md:1152:通过 admin.config.js 配置侧边栏内容，所有用户都能看到静态菜单。
+.claude/skills/unicloud/references/admin.md:1320:请查看 /uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/ 目录下是否有这些目录和文件，如果没有，请先尝试下载 uni-config-center 模块
+.claude/skills/unicloud/references/admin.md:1324:最后再重新上传 uni-config-center 模块
+.claude/skills/unicloud/references/admin.md:1435:├── admin.config.js                     # 系统配置（配置导航，菜单等）
+.claude/skills/unicloud/references/admin.md:1442:├── postcss.config.js                   # postcss 配置（浏览器兼容性）
+.claude/skills/unicloud/references/admin.md:1444:└── vue.config.js                       # vue配置文件
+.claude/skills/unicloud/references/admin.md:1552:├── admin.config.js                     # 系统配置（配置导航，菜单等）
+.claude/skills/unicloud/references/admin.md:1559:├── postcss.config.js                   # postcss 配置（浏览器兼容性）
+.claude/skills/unicloud/references/admin.md:1561:└── vue.config.js                       # vue配置文件
+.claude/skills/unicloud/references/admin.md:1566:# admin.config.js
+.claude/skills/unicloud/references/admin.md:1586:# admin.config.js
+.claude/skills/unicloud/references/admin.md:1654:在 uni-config-center/uni-map/config.js 中进行配置。（没有配置文件和目录就新建目录和文件）
+.claude/skills/unicloud/references/admin.md:2132:修改项目根目录的 admin.config.js 文件，添加以下内容，注意：value 的值需要与 $themes 中新增主题的键值保持一致：
+.claude/skills/unicloud/references/admin.md:2158:顶部窗口默认在左侧展示系统 Logo、右侧显示导航链接，效果如上图。展示内容可通过项目根目录下的admin.config.js文件进行配置，如下为示例：
+.claude/skills/unicloud/references/admin.md:2170:通过 admin.config.js 配置侧边栏内容，所有用户都能看到静态菜单。
+.claude/skills/unicloud/references/admin.md:2338:请查看 /uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/ 目录下是否有这些目录和文件，如果没有，请先尝试下载 uni-config-center 模块
+.claude/skills/unicloud/references/admin.md:2342:最后再重新上传 uni-config-center 模块
+.claude/skills/unicloud/references/admin.md:2453:├── admin.config.js                     # 系统配置（配置导航，菜单等）
+.claude/skills/unicloud/references/admin.md:2460:├── postcss.config.js                   # postcss 配置（浏览器兼容性）
+.claude/skills/unicloud/references/admin.md:2462:└── vue.config.js                       # vue配置文件
+.claude/skills/unicloud/references/admin.md:2570:├── admin.config.js                     # 系统配置（配置导航，菜单等）
+.claude/skills/unicloud/references/admin.md:2577:├── postcss.config.js                   # postcss 配置（浏览器兼容性）
+.claude/skills/unicloud/references/admin.md:2579:└── vue.config.js                       # vue配置文件
+.claude/skills/unicloud/references/admin.md:2584:# admin.config.js
+.claude/skills/unicloud/references/admin.md:2604:# admin.config.js
+.claude/skills/unicloud/references/admin.md:2633:  - # uni-pay-x的uni-config-center配置
+.claude/skills/unicloud/references/admin.md:2636:- # uni-pay的config-center配置
+.claude/skills/unicloud/references/admin.md:2656:uni-pay-x云端一体模板，包含前端页面、云对象、云端公共模块、uni-config-center配置、opendb数据表等内容。以及内置于uni-admin的支付统计报表。
+.claude/skills/unicloud/references/admin.md:2662:支付配置不在插件目录中，统一存放在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js 查看支付配置介绍
+.claude/skills/unicloud/references/admin.md:2672:配置文件在 uniCloud/cloudfunctions/common/uni-config-center/uni-pay/config.js
+.claude/skills/unicloud/references/admin.md:2836:当然，你也可以修改uni-pay-co/config/permission.js这个文件内的权限规则。
+.claude/skills/unicloud/references/admin.md:2904:当用自定义域名时，还需要在项目根目录添加 vue.config.js 文件，内容如下：
+.claude/skills/unicloud/references/admin.md:2953:│        │            ├─config                        配置
+.claude/skills/unicloud/references/admin.md:2996:│        │            ├─config                        配置
+.claude/skills/unicloud/references/admin.md:3344:连接数据库后，可以看到3个内置的库（admin、config、local），这3个库不要去动Ta
+.claude/skills/unicloud/references/other.md:435:uni-cms的云端的配置文件统一使用uni-config-center。
+.claude/skills/unicloud/references/other.md:439:新建配置文件（如不存在），路径为 uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center/uni-cms/config.json，用于配置uni-cms，完整配置如下:
+.claude/skills/unicloud/references/other.md:483:注意：uni-sec-check模块使用了微信的内容安全接口，所以依赖uni-open-bridge管理微信凭据，使用前需要在uni-config-center内添加uni-id配置， 具体配置参考uni-sec-check文档
+.claude/skills/unicloud/references/other.md:1215:该云对象根据在 uni-config-center 中配置固定凭据，从而有权定时向微信服务器发请求，将获取到的 access_token或ticket 保存到数据库 opendb-open-data 表中。
+.claude/skills/unicloud/references/other.md:1307:然后在项目的 uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json 文件中配置(如果不存在需手动新建)
+.claude/skills/unicloud/references/other.md:1311:uni-id-config中uni-id示例代码
+.claude/skills/unicloud/references/other.md:1317:在uni-config-center目录下新建子目录uni-open-bridge, 新增 config.json，配置 dcloudAppid ，详情见下面的示例代码
+.claude/skills/unicloud/references/other.md:1319:uni-id-config中uni-open-bridge示例代码
+.claude/skills/unicloud/references/other.md:1375:为了简化调用 getAccessToken()、getTicket() 已内置 fallback 到微信的服务器，需要在 config-center 中配置 appid appsecret，详情
+.claude/skills/unicloud/references/other.md:1495:// uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json
+.claude/skills/unicloud/references/other.md:1520:// uniCloud/cloudfunctions/common/uni-config-center/uni-id/config.json
+.claude/skills/unicloud/references/other.md:2301:## # uni-config-center 云配置中心
+.claude/skills/unicloud/references/other.md:2303:**URL:** https://doc.dcloud.net.cn/uniCloud/uni-config-center.html
+.claude/skills/unicloud/references/other.md:2306:- # uni-config-center 云配置中心
+.claude/skills/unicloud/references/other.md:2317:uni-config-center插件的下载地址：https://ext.dcloud.net.cn/plugin?id=4425
+.claude/skills/unicloud/references/other.md:2323:uni-config-center解决了上述问题。通过独立了公共模块，统一管理配置文件，做到配置和代码分离，更新代码不会覆盖配置，并且可以在多个云函数之间共享配置。
+.claude/skills/unicloud/references/other.md:2325:使用uni-config-center后的目录结构如下
+.claude/skills/unicloud/references/other.md:2329:如果你只是使用别人提供的插件要在uni-config-center内放配置文件，则无需关注下面的内容。只要按照插件作者约定的插件配置目录存放你的配置文件即可
+.claude/skills/unicloud/references/other.md:2331:例如，在云函数cf2内使用uni-config-center，步骤如下：
+.claude/skills/unicloud/references/other.md:2337:以上述目录结构为例，在云函数cf2内获取share-config配置目录下的配置内容，示例代码如下
+.claude/skills/unicloud/references/other.md:2347:获取配置内容接口有以下几种形式，如果在createConfig时传入了defaultConfig，会和配置目录下的config.json合并作为完整的配置文件。
+.claude/skills/unicloud/references/other.md:2364:  │  └─config.json // cf1使用的配置文件
+.claude/skills/unicloud/references/other.md:2367:     └─config.json // cf2使用的配置文件
+.claude/skills/unicloud/references/other.md:2375:  │  └─config.json // cf1使用的配置文件
+.claude/skills/unicloud/references/other.md:2378:     └─config.json // cf2使用的配置文件
+.claude/skills/unicloud/references/other.md:2385:  │  ├─uni-config-center
+.claude/skills/unicloud/references/other.md:2387:  │  │  │   └─config.json // 插件配置文件
+.claude/skills/unicloud/references/other.md:2389:  │  │      └─config.json // 插件配置文件
+.claude/skills/unicloud/references/other.md:2398:  │  ├─uni-config-center
+.claude/skills/unicloud/references/other.md:2400:  │  │  │   └─config.json // 插件配置文件
+.claude/skills/unicloud/references/other.md:2402:  │  │      └─config.json // 插件配置文件
+.claude/skills/unicloud/references/other.md:3216:开发者配置的duration、limit、blockTime三个参数以hash类型存储在redis内，key为：unicloud:ip-freq-config:hash。
+.claude/skills/unicloud/references/other.md:3635:配置路径：unicloud配置中心 ，uni-config-center->uni-captcha->config.json 示例：
+.claude/skills/unicloud/references/other.md:3639:注意：uni-config-center不支持注释，如果直接复制配置示例代码，要将注释删除
+.claude/skills/unicloud/references/other.md:3645:在云对象uni-captcha-co中配置，路径：/uni_modules/uni-captcha/uniCloud/cloudfunctions/uni-captcha-co/config.js->image-captcha 云对象uni-captcha-co中的配置，优先级大于在unicloud配置中心的配置
+.claude/skills/unicloud/references/other.md:4031:接下来，你需要在服务器上，根据自己的具体情况，通过config.json配置mongodb数据库、文件存储、redis等，config.json的完整配置及解释，参考。
+.claude/skills/unicloud/references/other.md:4071:./unicloud create-config
+.claude/skills/unicloud/references/other.md:4109:在项目中的uniCloud目录右键-uni云开发软件版-创建本地调试配置文件，即可生成config.json配置文件。
+.claude/skills/unicloud/references/other.md:4113:你需要根据自己的具体情况，配置mongodb数据库、文件存储、redis等，config.json的完整配置及解释，详见
+.claude/skills/unicloud/references/other.md:4137:uni云开发软件版需要单独配置mongodb数据库、文件存储、redis等，所有配置全部在config.json中完成。
+.claude/skills/unicloud/references/other.md:4139:HBuilderX端开发配置、服务器端线上配置，都通过 config.json实现，且规则保持一致。
+.claude/skills/unicloud/references/other.md:4369:├── config.js // 用于配置 router 应用根目录、中间件等
+.claude/skills/unicloud/references/other.md:4380:├── config.js // 用于配置 router 应用根目录、中间件等
+.claude/skills/unicloud/references/other.md:4445:    // config: 触发器配置，在定时触发器下，config 格式为 cron 表达式，规则见下方说明
+.claude/skills/unicloud/references/other.md:4446:    "config": "0 0 2 1 * * *"
+.claude/skills/unicloud/references/other.md:4461:    // config: 触发器配置，在定时触发器下，config 格式为 cron 表达式，规则见下方说明
+.claude/skills/unicloud/references/other.md:4462:    "config": "0 0 2 1 * * *"
+.claude/skills/unicloud/references/other.md:4793:本模块相关配置需在uni-config-center 内进行配置，配置文件位于uniCloud/cloudfunctions/common/uni-config-center/uni-cloud-s2s/config.json。
+.claude/skills/unicloud/references/other.md:4805:本模块相关配置需在uni-config-center 内进行配置，配置文件位于uniCloud/cloudfunctions/common/uni-config-center/uni-cloud-s2s/config.json。

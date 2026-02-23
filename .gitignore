@@ -1,0 +1,19 @@
+# Editor temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Runtime and cache files
+cache/
+file-history/
+history.jsonl
+paste-cache/
+shell-snapshots/
+stats-cache.json
+statsig/
+debug/
+telemetry/
+
+# Local settings (may contain sensitive info)
+settings.local.json

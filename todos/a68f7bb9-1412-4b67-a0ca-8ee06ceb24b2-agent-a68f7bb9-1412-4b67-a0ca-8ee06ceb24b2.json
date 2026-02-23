@@ -1,0 +1,37 @@
+[
+  {
+    "content": "运行 setup-plan.sh 脚本获取配置",
+    "status": "completed",
+    "activeForm": "运行 setup-plan.sh 脚本获取配置"
+  },
+  {
+    "content": "读取功能规范和宪章文档",
+    "status": "completed",
+    "activeForm": "读取功能规范和宪章文档"
+  },
+  {
+    "content": "填充技术上下文和宪章检查",
+    "status": "completed",
+    "activeForm": "填充技术上下文和宪章检查"
+  },
+  {
+    "content": "Phase 0: 生成研究文档",
+    "status": "in_progress",
+    "activeForm": "生成研究文档"
+  },
+  {
+    "content": "Phase 1: 生成数据模型和 API 合约",
+    "status": "pending",
+    "activeForm": "生成数据模型和 API 合约"
+  },
+  {
+    "content": "Phase 1: 更新 agent 上下文",
+    "status": "pending",
+    "activeForm": "更新 agent 上下文"
+  },
+  {
+    "content": "Phase 1: 重新评估宪章检查",
+    "status": "pending",
+    "activeForm": "重新评估宪章检查"
+  }
+]

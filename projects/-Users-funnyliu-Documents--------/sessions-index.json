@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "96278a8e-0f60-4105-a09e-ed2644c5a80d",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/96278a8e-0f60-4105-a09e-ed2644c5a80d.jsonl",
+      "fileMtime": 1770112270734,
+      "firstPrompt": "打开开发模式",
+      "summary": "Development mode activated, system initialized successfully.",
+      "messageCount": 6,
+      "created": "2026-01-08T13:01:36.198Z",
+      "modified": "2026-01-09T06:16:02.689Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "6cd94d81-0056-4234-918b-d4a9d5690db2",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/6cd94d81-0056-4234-918b-d4a9d5690db2.jsonl",
+      "fileMtime": 1770112272006,
+      "firstPrompt": "打开开发模式",
+      "summary": "Development Mode Activation Success",
+      "messageCount": 3,
+      "created": "2026-01-13T11:16:39.287Z",
+      "modified": "2026-01-13T11:17:04.239Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "4a6ea32a-d9ac-4188-9f3b-a7e28b410d52",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/4a6ea32a-d9ac-4188-9f3b-a7e28b410d52.jsonl",
+      "fileMtime": 1770112273873,
+      "firstPrompt": "重启项目",
+      "summary": "项目重启+顾客咨询导航+弹窗处理",
+      "messageCount": 37,
+      "created": "2026-01-27T09:59:18.507Z",
+      "modified": "2026-01-27T13:55:42.806Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "7e671c3a-7be9-497c-86c4-43d3acdfd573",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/7e671c3a-7be9-497c-86c4-43d3acdfd573.jsonl",
+      "fileMtime": 1770112275260,
+      "firstPrompt": "启动测试模式",
+      "summary": "Test Mode Startup and AI System Launch",
+      "messageCount": 14,
+      "created": "2026-01-14T09:02:13.978Z",
+      "modified": "2026-01-14T09:16:58.094Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "be32409e-9eb2-43e0-a03d-54db8976a6af",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/be32409e-9eb2-43e0-a03d-54db8976a6af.jsonl",
+      "fileMtime": 1770112276363,
+      "firstPrompt": "重启一下项目",
+      "summary": "Project restart and session termination",
+      "messageCount": 7,
+      "created": "2026-01-21T10:06:08.403Z",
+      "modified": "2026-01-21T10:08:26.849Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "29fab144-96a7-4ed3-b09b-9dfbcd02bf15",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/29fab144-96a7-4ed3-b09b-9dfbcd02bf15.jsonl",
+      "fileMtime": 1770112278179,
+      "firstPrompt": "启动开发模式",
+      "summary": "启动开发模式自动化监听系统",
+      "messageCount": 7,
+      "created": "2026-01-21T10:15:37.520Z",
+      "modified": "2026-01-21T14:13:13.446Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "ddfce7fc-7ca5-4e90-959a-64b4ef601e1e",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/ddfce7fc-7ca5-4e90-959a-64b4ef601e1e.jsonl",
+      "fileMtime": 1770112279127,
+      "firstPrompt": "现在开发模式启动了吗？",
+      "summary": "Dev Mode Started Successfully",
+      "messageCount": 6,
+      "created": "2026-01-21T14:13:57.971Z",
+      "modified": "2026-01-21T14:16:11.545Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "92c2f1dc-5e7f-47e1-8f11-eadfa937df31",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/92c2f1dc-5e7f-47e1-8f11-eadfa937df31.jsonl",
+      "fileMtime": 1770112280399,
+      "firstPrompt": "重启一下开发模式",
+      "summary": "Restart Development Mode",
+      "messageCount": 1,
+      "created": "2026-01-21T10:09:16.218Z",
+      "modified": "2026-01-21T10:10:04.932Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "7dba023e-ff23-46d7-9970-5d30d4459cf5",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents--------/7dba023e-ff23-46d7-9970-5d30d4459cf5.jsonl",
+      "fileMtime": 1770112282011,
+      "firstPrompt": "我想要ai回复时，用户问题跟业务无关时，ai回复一个固定的json参数，然后系统收到这个参数就选择不回复。应该怎么做？提示词里加什么内容？先回答我",
+      "summary": "AI Skip Reply: Knowledge Base Filtering System",
+      "messageCount": 42,
+      "created": "2026-01-14T09:18:52.178Z",
+      "modified": "2026-01-14T11:51:47.912Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/来客自动化回复",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "/Users/funnyliu/Documents/量子膜门头设计"
+}

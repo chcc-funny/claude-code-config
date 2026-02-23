@@ -1,0 +1,32 @@
+[
+  {
+    "content": "创建 team 目录和相关页面文件结构",
+    "status": "completed",
+    "activeForm": "创建 team 目录和相关页面文件结构"
+  },
+  {
+    "content": "创建员工管理页面 (pages/team/employee.vue)",
+    "status": "in_progress",
+    "activeForm": "创建员工管理页面"
+  },
+  {
+    "content": "创建岗位管理页面 (pages/team/position.vue)",
+    "status": "pending",
+    "activeForm": "创建岗位管理页面"
+  },
+  {
+    "content": "更新 pages.json 添加团队管理路由",
+    "status": "pending",
+    "activeForm": "更新 pages.json 添加路由"
+  },
+  {
+    "content": "创建员工管理云函数",
+    "status": "pending",
+    "activeForm": "创建员工管理云函数"
+  },
+  {
+    "content": "创建岗位管理云函数",
+    "status": "pending",
+    "activeForm": "创建岗位管理云函数"
+  }
+]

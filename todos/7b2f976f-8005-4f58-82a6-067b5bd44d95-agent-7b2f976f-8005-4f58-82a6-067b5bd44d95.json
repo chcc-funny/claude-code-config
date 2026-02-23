@@ -1,0 +1,32 @@
+[
+  {
+    "content": "修复 CRITICAL 级别问题 (API 密钥后端化)",
+    "status": "in_progress",
+    "activeForm": "修复 CRITICAL 级别问题 (API 密钥后端化)"
+  },
+  {
+    "content": "修复 HIGH 级别问题 (歧义需求)",
+    "status": "pending",
+    "activeForm": "修复 HIGH 级别问题 (歧义需求)"
+  },
+  {
+    "content": "修复 MEDIUM 级别问题 (技术规范)",
+    "status": "pending",
+    "activeForm": "修复 MEDIUM 级别问题 (技术规范)"
+  },
+  {
+    "content": "合并重复任务",
+    "status": "pending",
+    "activeForm": "合并重复任务"
+  },
+  {
+    "content": "补充实体定义",
+    "status": "pending",
+    "activeForm": "补充实体定义"
+  },
+  {
+    "content": "验证修改结果",
+    "status": "pending",
+    "activeForm": "验证修改结果"
+  }
+]

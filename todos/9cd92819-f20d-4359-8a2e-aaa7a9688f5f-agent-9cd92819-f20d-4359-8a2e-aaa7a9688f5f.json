@@ -1,0 +1,22 @@
+[
+  {
+    "content": "下载 Chrome Remote Desktop 安装包",
+    "status": "completed",
+    "activeForm": "正在下载 Chrome Remote Desktop 安装包"
+  },
+  {
+    "content": "安装 Chrome Remote Desktop Host",
+    "status": "completed",
+    "activeForm": "正在安装 Chrome Remote Desktop Host"
+  },
+  {
+    "content": "配置远程访问权限",
+    "status": "in_progress",
+    "activeForm": "正在配置远程访问权限"
+  },
+  {
+    "content": "在浏览器中完成设置",
+    "status": "pending",
+    "activeForm": "正在浏览器中完成设置"
+  }
+]

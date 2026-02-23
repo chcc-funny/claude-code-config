@@ -1,0 +1,22 @@
+[
+  {
+    "content": "修复 selectors.js - 添加缺少的选择器(抖音私信、客服模式、确定按钮等)",
+    "status": "pending",
+    "activeForm": "正在修复 selectors.js - 添加缺少的选择器"
+  },
+  {
+    "content": "重写 client.js 的 navigateToMessages() 方法,添加新标签页切换和完整流程",
+    "status": "pending",
+    "activeForm": "正在重写 navigateToMessages() 方法"
+  },
+  {
+    "content": "优化弹窗选择器,提高准确性",
+    "status": "pending",
+    "activeForm": "正在优化弹窗选择器"
+  },
+  {
+    "content": "测试修复后的代码并创建 git commit",
+    "status": "pending",
+    "activeForm": "正在创建 git commit"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "content": "分析现有数据库结构，设计数据后台所需的新表和字段",
+    "status": "completed",
+    "activeForm": "分析数据库结构"
+  },
+  {
+    "content": "创建5个新数据库表（admin_users、api_costs、stats_cache、ratings、play_progress）",
+    "status": "completed",
+    "activeForm": "创建数据库表"
+  },
+  {
+    "content": "开发数据聚合云函数（统计关键指标）",
+    "status": "in_progress",
+    "activeForm": "开发数据聚合云函数"
+  },
+  {
+    "content": "实现管理员登录云函数",
+    "status": "pending",
+    "activeForm": "实现管理员登录"
+  },
+  {
+    "content": "开发用户指标看板（总用户数、日活、月活、留存率、付费率）",
+    "status": "pending",
+    "activeForm": "开发用户指标看板"
+  },
+  {
+    "content": "开发内容指标看板（故事生成量、播放完成率、评分分布、模板复用率）",
+    "status": "pending",
+    "activeForm": "开发内容指标看板"
+  },
+  {
+    "content": "开发付费指标看板（转化漏斗、订阅占比、MRR、LTV）",
+    "status": "pending",
+    "activeForm": "开发付费指标看板"
+  },
+  {
+    "content": "开发成本指标看板（API调用量、单个故事成本、模板系统成本统计）",
+    "status": "pending",
+    "activeForm": "开发成本指标看板"
+  },
+  {
+    "content": "实现图表可视化组件（趋势图、分布图）",
+    "status": "pending",
+    "activeForm": "实现图表可视化组件"
+  }
+]

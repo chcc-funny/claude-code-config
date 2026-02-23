@@ -1,0 +1,459 @@
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-217-	} = data; // uni-pay-orders 表内的数据均可获取到
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-218-
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-219-	let score = db.command.inc(uniAiChatConfig.earnedScore.pay * total_fee/100)
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md:220:	let res = await db.collection('uni-id-users')
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-221-			.doc(user_id)
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-222-			.update({score})
+/Users/funnyliu/.claude/skills/unicloud/references/ai.md-223-	// console.log(res)
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-580-- # API操作数据库的方式
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-581-- # 获取数据库对象的API
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-582-  - # 获取其他服务空间数据库实例
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:583:- # 创建集合/表的API
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-584-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-585-uniCloud提供了一个 JSON 格式的文档型数据库。顾名思义，数据库中的每条记录都是一个 JSON 格式的文档。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-586-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-730-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-731-集合/数据表 Collection 的方法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-732-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:733:通过 db.collection(name) 可以获取指定数据表的引用，在数据表上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-734-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-735-collection对象的方法可以增和查数据，删和改不能直接操作，需要collection对象通过doc或get得到指定的记录后再调用remove或update方法进行删改。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-736-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1723-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1724-Example 1 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1725-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:1726:db.collection('scores').aggregate()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1727-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1728-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1729-Example 2 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1730-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:1731:db.collection('scores').aggregate()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1732-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1733-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1734-Example 3 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1735-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1736-const db = uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:1737:const collection = db.collection('test')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1738-const aggregate = collection.aggregate() // 云函数实例复用时，此聚合实例也会复用，导致Bug
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1739-exports.main = async function(){
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1740-  const res = await aggregate.match({a:1}).end()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1745-Example 4 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1746-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1747-const db = uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:1748:const collection = db.collection('test')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1749-const aggregate = collection.aggregate() // 云函数实例复用时，此聚合实例也会复用，导致Bug
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1750-exports.main = async function(){
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-1751-  const res = await aggregate.match({a:1}).end()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2417-Example 1 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2418-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2419-const dbCmd = db.command
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2420:let res = await db.collection('todo').where(dbCmd.and([
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2421-  {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2422-    progress: dbCmd.gt(50)
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2423-  },
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2430-Example 2 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2431-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2432-const dbCmd = db.command
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2433:let res = await db.collection('todo').where(dbCmd.and([
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2434-  {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2435-    progress: dbCmd.gt(50)
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2436-  },
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2443-Example 3 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2444-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2445-const dbCmd = db.command
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2446:let res = await db.collection('todo').where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2447-  progress: dbCmd.gt(50),
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2448-  tags: 'cloud'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2449-}).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2452-Example 4 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2453-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2454-const dbCmd = db.command
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2455:let res = await db.collection('todo').where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2456-  progress: dbCmd.gt(50),
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2457-  tags: 'cloud'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2458-}).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2950-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2951-Example 1 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2952-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2953:db.collection('scores').aggregate()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2954-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2955-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2956-Example 2 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2957-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2958:db.collection('scores').aggregate()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2959-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2960-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2961-Example 3 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2962-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2963-const db = uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2964:const collection = db.collection('test')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2965-const aggregate = collection.aggregate() // 云函数实例复用时，此聚合实例也会复用，导致Bug
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2966-exports.main = async function(){
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2967-  const res = await aggregate.match({a:1}).end()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2972-Example 4 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2973-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2974-const db = uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:2975:const collection = db.collection('test')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2976-const aggregate = collection.aggregate() // 云函数实例复用时，此聚合实例也会复用，导致Bug
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2977-exports.main = async function(){
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-2978-  const res = await aggregate.match({a:1}).end()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4476-- # API操作数据库的方式
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4477-- # 获取数据库对象的API
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4478-  - # 获取其他服务空间数据库实例
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:4479:- # 创建集合/表的API
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4480-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4481-uniCloud提供了一个 JSON 格式的文档型数据库。顾名思义，数据库中的每条记录都是一个 JSON 格式的文档。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4482-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4626-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4627-集合/数据表 Collection 的方法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4628-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md:4629:通过 db.collection(name) 可以获取指定数据表的引用，在数据表上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4630-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4631-collection对象的方法可以增和查数据，删和改不能直接操作，需要collection对象通过doc或get得到指定的记录后再调用remove或update方法进行删改。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_database.md-4632-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2820-  const transaction = await db.startTransaction()
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2821-  // 其他业务逻辑...
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2822-  // 库存减一
+/Users/funnyliu/.claude/skills/unicloud/references/other.md:2823:  const reduceRes = await db.collection('goods').where({
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2824-    _id: 'goods_id', // 商品ID
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2825-    stock: dbCmd.gt(1) // 限制库存大于1的才允许扣除库存
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2826-  }).update({
+--
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2845-  const transaction = await db.startTransaction()
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2846-  // 其他业务逻辑...
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2847-  // 库存减一
+/Users/funnyliu/.claude/skills/unicloud/references/other.md:2848:  const reduceRes = await db.collection('goods').where({
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2849-    _id: 'goods_id', // 商品ID
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2850-    stock: dbCmd.gt(1) // 限制库存大于1的才允许扣除库存
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-2851-  }).update({
+--
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3832-  if(pageSize > 100){
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3833-    throw new Error('单页数据不可超过100条')
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3834-  }
+/Users/funnyliu/.claude/skills/unicloud/references/other.md:3835:  const res = await db.collection('book').where({
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3836-    create_date: dbCmd.lt(lastCreateDate)
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3837-  })
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3838-  .limit(pageSize)
+--
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3852-  if(pageSize > 100){
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3853-    throw new Error('单页数据不可超过100条')
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3854-  }
+/Users/funnyliu/.claude/skills/unicloud/references/other.md:3855:  const res = await db.collection('book').where({
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3856-    create_date: dbCmd.lt(lastCreateDate)
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3857-  })
+/Users/funnyliu/.claude/skills/unicloud/references/other.md-3858-  .limit(pageSize)
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-717-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-718-// 客户端js直接操作云数据库，查询list表的数据。无需服务器代码
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-719-const db = uniCloud.database() // 获取云数据库的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:720:db.collection('list').get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-721-  .then((res)=>{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-722-    // res 为数据库查询结果
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-723-  }).catch((err)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-729-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-730-// 客户端js直接操作云数据库，查询list表的数据。无需服务器代码
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-731-const db = uniCloud.database() // 获取云数据库的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:732:db.collection('list').get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-733-  .then((res)=>{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-734-    // res 为数据库查询结果
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-735-  }).catch((err)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1395-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1396-// 客户端js直接操作云数据库，查询list表的数据。无需服务器代码
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1397-const db = uniCloud.database() // 获取云数据库的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1398:db.collection('list').get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1399-  .then((res)=>{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1400-    // res 为数据库查询结果
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1401-  }).catch((err)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1407-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1408-// 客户端js直接操作云数据库，查询list表的数据。无需服务器代码
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1409-const db = uniCloud.database() // 获取云数据库的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1410:db.collection('list').get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1411-  .then((res)=>{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1412-    // res 为数据库查询结果
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1413-  }).catch((err)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1447-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1448-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1449-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1450:通过 db.collection(name) 可以获取指定集合的引用，在集合上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1451-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1452-查询及更新指令用于在 where 中指定字段需满足的条件，指令可通过 db.command 对象取得。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1453-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1454:通过 db.collection(collectionName).doc(docId) 可以获取指定集合上指定 _id 的记录的引用，在记录上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1455-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1456-doc(docId)方法的参数只能是字符串，即数据库默认的_id字段。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1457-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1611-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1612-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1613-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1614:使用腾讯云时更新方法必须搭配doc、where方法使用，db.collection('test').update()会报如下错误：param should have required property 'query'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1615-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1616-collection.doc().update(Object data)
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1617-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1811-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1812-const db = uniCloud.database();
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1813-// 获取 `user` 集合的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1814:const collection = db.collection('user');
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1815-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1816-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1817-Example 2 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1818-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1819-const db = uniCloud.database();
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1820-// 获取 `user` 集合的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1821:const collection = db.collection('user');
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1822-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1823-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1824-Example 3 (js):
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1939-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1940-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1941-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1942:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1943-  .where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1944-    name: "hello-uni-app" //传统MongoDB写法，不是jql写法。实际开发中推荐使用jql写法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1945-  }).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1955-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1956-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1957-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1958:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1959-  .where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1960-    name: "hello-uni-app" //传统MongoDB写法，不是jql写法。实际开发中推荐使用jql写法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1961-  }).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1971-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1972-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1973-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1974:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1975-	.where('name=="hello-uni-app"')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1976-	.get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1977-	.then((res)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1986-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1987-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1988-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:1989:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1990-	.where('name=="hello-uni-app"')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1991-	.get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-1992-	.then((res)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2574-  return Object.prototype.toString.call(val).slice(8, -1).toLowerCase()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2575-}
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2576-exports.main = async (event, context) => {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2577:  const addRes = await db.collection('date-test').add({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2578-    dateStr: '2022-07-01T02:50:11.142Z',
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2579-    dateObj: new Date()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2580-  })
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2581:  const getRes = await db.collection('date-test').doc(addRes.id).get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2582-  const {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2583-    dateStr,
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2584-    dateObj
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2598-  return Object.prototype.toString.call(val).slice(8, -1).toLowerCase()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2599-}
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2600-exports.main = async (event, context) => {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2601:  const addRes = await db.collection('date-test').add({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2602-    dateStr: '2022-07-01T02:50:11.142Z',
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2603-    dateObj: new Date()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2604-  })
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2605:  const getRes = await db.collection('date-test').doc(addRes.id).get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2606-  const {
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2607-    dateStr,
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2608-    dateObj
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2717-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2718-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2719-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2720:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2721-  .where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2722-    name: "hello-uni-app" //传统MongoDB写法，不是jql写法。实际开发中推荐使用jql写法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2723-  }).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2733-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2734-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2735-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2736:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2737-  .where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2738-    name: "hello-uni-app" //传统MongoDB写法，不是jql写法。实际开发中推荐使用jql写法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2739-  }).get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2749-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2750-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2751-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2752:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2753-	.where('name=="hello-uni-app"')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2754-	.get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2755-	.then((res)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2764-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2765-// 获取db引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2766-const db = uniCloud.databaseForJQL() //代码块为cdb
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:2767:db.collection('list')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2768-	.where('name=="hello-uni-app"')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2769-	.get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-2770-	.then((res)=>{
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3797-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3798-Example 3 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3799-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:3800:const res = await db.collection('article')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3801-.groupBy('dateToString(add(new Date(0),publish_date),"%Y-%m-%d","+0800") as publish_date_str')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3802-.groupField('count(*) as total')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3803-.get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3805-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3806-Example 4 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3807-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:3808:const res = await db.collection('article')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3809-.groupBy('dateToString(add(new Date(0),publish_date),"%Y-%m-%d","+0800") as publish_date_str')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3810-.groupField('count(*) as total')
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-3811-.get()
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5347-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5348-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5349-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:5350:在首次向不存在的集合中插入数据时，MongoDB 会隐式创建集合。如果要显式创建集合，可以使用 createCollection 方法。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5351-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5352-db.createCollection(name: string, options?: CreateCollectionOptions): Promise<Collection>
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5353-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5367-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5368-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5369-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:5370:collection.createIndex(indexSpec: IndexSpecification, options?: CreateIndexesOptions): Promise<string>
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5371-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5372-IndexSpecification 是一个对象，定义了索引的字段和排序方式。它的键是要索引的字段名，值是排序方式（1 表示升序，-1 表示降序，2dsphere 表示地理空间索引，2d 表示二维索引等）。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-5373-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6113-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6114-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6115-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6116:通过 db.collection(name) 可以获取指定集合的引用，在集合上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6117-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6118-查询及更新指令用于在 where 中指定字段需满足的条件，指令可通过 db.command 对象取得。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6119-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6120:通过 db.collection(collectionName).doc(docId) 可以获取指定集合上指定 _id 的记录的引用，在记录上可以进行以下操作
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6121-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6122-doc(docId)方法的参数只能是字符串，即数据库默认的_id字段。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6123-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6277-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6278-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6279-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6280:使用腾讯云时更新方法必须搭配doc、where方法使用，db.collection('test').update()会报如下错误：param should have required property 'query'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6281-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6282-collection.doc().update(Object data)
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6283-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6477-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6478-const db = uniCloud.database();
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6479-// 获取 `user` 集合的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6480:const collection = db.collection('user');
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6481-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6482-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6483-Example 2 (js):
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6484-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6485-const db = uniCloud.database();
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6486-// 获取 `user` 集合的引用
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6487:const collection = db.collection('user');
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6488-```
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6489-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6490-Example 3 (js):
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6899-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6900-expiresIn是缓存有效期，单位秒，有效期的开始时间为第一次cache到redis的时间（其实就是redis自带的有效期）。如果不填，就意味着不会根据时间失效。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6901-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6902:配置成功后，客户端或云端JQL查询db.collection('test').limit(10).get()时，就会优先去redis中找，如果没找到，会从MongoDB中找然后自动cache到redis中。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6903-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6904-命中缓存时，clientDB或使用了jql扩展的云函数/云对象会输出以下日志
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6905-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6911-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6912-JQL Cache Redis会将缓存配置对应的查询结果缓存到key为unicloud:jql-cache:${id}:string的redis缓存内。可以在uniCloud web控制台的redis视图中找到。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6913-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6914:配置"jql": "db.collection('test').limit(10).get()"时需注意，普通的JQL语句放在json的value中需要对引号转义，见下。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6915-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6916-由于需要将查询语句放在json文件内，而json内字符串又需要引号包围，所以对于查询语句内使用双引号的场景需转义后再放到配置内。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6917-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6929-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6930-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6931-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6932:对上述数据库指令不能直接将缓存配置中的jql配置为const book = db.collection('book').limit(10).getTemp();const author = db.collection('author').limit(10).getTemp();db.multiSend(book,author)
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6933-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6934-需要单独配置book表的查询语句和author表的查询语句，注意getTemp方法也需要改为get方法
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6935-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6955-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6956-[{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6957-	"id": "test-get", // 缓存id，不可重复，必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6958:	"jql": "db.collection('test').limit(10).get()", // 要缓存的数据库指令，必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6959-	"expiresIn": 3600 // 缓存有效期，单位秒，非必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6960-}]
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6961-```
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6964-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6965-[{
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6966-	"id": "test-get", // 缓存id，不可重复，必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:6967:	"jql": "db.collection('test').limit(10).get()", // 要缓存的数据库指令，必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6968-	"expiresIn": 3600 // 缓存有效期，单位秒，非必填
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6969-}]
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-6970-```
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10249-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10250-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10251-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:10252:那么使用db.collection('book').field("price.vip").get()，就可以只返回vip价格，而不返回普通价格。查询结果如下：
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10253-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10254-示例源码如下，请查看 pre > code 标签中的内容
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10255-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10341-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10342-也就是数据库查到了110条记录，通过count返回；而网络侧只给前端返回了100条数据，通过affectedDocs表示。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10343-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:10344:使用count()方法，如db.collection('order').count()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10345-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10346-可以继续加where等条件进行数据记录过滤。
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10347-
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10763-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10764-// 注意，此处的db是通过 uniCloud.databaseForJQL() 得到，而不是 uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10765-const db = uniCloud.databaseForJQL()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:10766:let res = await db.collection('table').where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10767-  field1: 'value1'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10768-}).get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10769-```
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10772-```js
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10773-// 注意，此处的db是通过 uniCloud.databaseForJQL() 得到，而不是 uniCloud.database()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10774-const db = uniCloud.databaseForJQL()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:10775:let res = await db.collection('table').where({
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10776-  field1: 'value1'
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10777-}).get()
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-10778-```
+--
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11164-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11165-read、count、delete、update操作可能有此参数
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11166-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md:11167:触发器收到的where参数为转化后的查询条件，可以直接作为参数传给db.collection()和dbJql.collection()的where方法。jql语句使用doc方法时也会转成where，形如：{_id: 'xxx'}
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11168-
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11169-read、delete、update操作可能有此参数，新增于 3.7.0
+/Users/funnyliu/.claude/skills/unicloud/references/cloud_functions.md-11170-

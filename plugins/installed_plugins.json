@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "plugins": {
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/funnyliu",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/code-review/aa296ec81e8c",
+        "version": "aa296ec81e8c",
+        "installedAt": "2026-01-06T12:45:11.771Z",
+        "lastUpdated": "2026-02-23T04:54:11.682Z"
+      }
+    ],
+    "ralph-wiggum@claude-plugins-official": [
+      {
+        "scope": "local",
+        "projectPath": "/Users/funnyliu",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/ralph-wiggum/dbc4a7733cd4",
+        "version": "dbc4a7733cd4",
+        "installedAt": "2026-01-06T13:16:32.130Z",
+        "lastUpdated": "2026-01-06T13:16:48.379Z"
+      }
+    ],
+    "ralph-wiggum@claude-code-plugins": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/funnyliu/Documents/bedtimestories",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-code-plugins/ralph-wiggum/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-06T14:27:19.211Z",
+        "lastUpdated": "2026-01-06T14:27:19.211Z"
+      }
+    ],
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/github/aa296ec81e8c",
+        "version": "aa296ec81e8c",
+        "installedAt": "2026-02-04T11:33:12.159Z",
+        "lastUpdated": "2026-02-23T04:47:28.592Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/context7/aa296ec81e8c",
+        "version": "aa296ec81e8c",
+        "installedAt": "2026-02-04T11:33:40.781Z",
+        "lastUpdated": "2026-02-23T04:47:28.592Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/typescript-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-04T11:34:25.224Z",
+        "lastUpdated": "2026-02-04T11:34:25.224Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "pyright-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/pyright-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-04T11:35:32.080Z",
+        "lastUpdated": "2026-02-04T11:35:32.080Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "jdtls-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/jdtls-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-04T11:37:00.537Z",
+        "lastUpdated": "2026-02-04T11:37:00.537Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/funnyliu/.claude/plugins/cache/claude-plugins-official/skill-creator/aa296ec81e8c",
+        "version": "aa296ec81e8c",
+        "installedAt": "2026-02-23T06:14:29.079Z",
+        "lastUpdated": "2026-02-23T06:14:29.079Z",
+        "gitCommitSha": "aa296ec81e8ccb49c9784f167c2c0aa625a86cec"
+      }
+    ]
+  }
+}

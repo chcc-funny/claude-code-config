@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/funnyliu/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-02-23T09:49:07.432Z"
+  },
+  "claude-code-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-code"
+    },
+    "installLocation": "/Users/funnyliu/.claude/plugins/marketplaces/claude-code-plugins",
+    "lastUpdated": "2026-02-23T08:55:55.194Z"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "10aa3740-e4d9-4616-add8-4ed5cfc6f34d",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/10aa3740-e4d9-4616-add8-4ed5cfc6f34d.jsonl",
+      "fileMtime": 1769692324646,
+      "firstPrompt": "what is 2+2?",
+      "messageCount": 2,
+      "created": "2026-01-29T13:12:03.313Z",
+      "modified": "2026-01-29T13:12:04.636Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "20098ff7-f2e6-4a60-841d-40c493020c20",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/20098ff7-f2e6-4a60-841d-40c493020c20.jsonl",
+      "fileMtime": 1769694105340,
+      "firstPrompt": "No prompt",
+      "messageCount": 10,
+      "created": "2026-01-29T13:38:31.100Z",
+      "modified": "2026-01-29T13:41:45.315Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "c2c0797c-71e1-48a9-98ce-368766aded88",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/c2c0797c-71e1-48a9-98ce-368766aded88.jsonl",
+      "fileMtime": 1769866614206,
+      "firstPrompt": "what is 2+2?",
+      "messageCount": 2,
+      "created": "2026-01-31T13:36:52.054Z",
+      "modified": "2026-01-31T13:36:54.181Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "e53b62b9-80e9-4196-8480-08776bb25ff0",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/e53b62b9-80e9-4196-8480-08776bb25ff0.jsonl",
+      "fileMtime": 1769941313568,
+      "firstPrompt": "what is 2+2?",
+      "messageCount": 2,
+      "created": "2026-02-01T10:21:51.842Z",
+      "modified": "2026-02-01T10:21:53.485Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "82299bbb-2303-4849-81ad-96aa0cd4bd36",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/82299bbb-2303-4849-81ad-96aa0cd4bd36.jsonl",
+      "fileMtime": 1769941725771,
+      "firstPrompt": "what is 2+2?",
+      "messageCount": 2,
+      "created": "2026-02-01T10:28:43.872Z",
+      "modified": "2026-02-01T10:28:45.760Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "7ba6a30e-e300-4b4a-9a8d-f5c63ea75654",
+      "fullPath": "/Users/funnyliu/.claude/projects/-/7ba6a30e-e300-4b4a-9a8d-f5c63ea75654.jsonl",
+      "fileMtime": 1769941740701,
+      "firstPrompt": "what is 2+2?",
+      "messageCount": 2,
+      "created": "2026-02-01T10:28:59.270Z",
+      "modified": "2026-02-01T10:29:00.672Z",
+      "gitBranch": "",
+      "projectPath": "/",
+      "isSidechain": false
+    }
+  ]
+}

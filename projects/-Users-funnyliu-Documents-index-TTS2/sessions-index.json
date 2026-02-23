@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "f6d592b4-248f-452c-ae23-4a90fc83055b",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/f6d592b4-248f-452c-ae23-4a90fc83055b.jsonl",
+      "fileMtime": 1770018534214,
+      "firstPrompt": "\"⏺ 完美！我已经修复了 wetext 库的 Python 3.9 兼容性问题。现在让我重新测试：  ⏺ Bash(cd /Users/funnyliu/Documents/index-TTS2 && PYTHONPATH=\"/Us  timeout: 3m        ers/funnyliu/Documents/index-TTS2:$PYTHONPATH\"               0s…",
+      "summary": "Python 3.9 Compatibility Fixes for TTS Project",
+      "messageCount": 2,
+      "created": "2026-01-02T12:14:05.770Z",
+      "modified": "2026-01-02T12:14:06.839Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "0dd96a9d-a917-4ef5-8f0a-7ef9a16c4ed2",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/0dd96a9d-a917-4ef5-8f0a-7ef9a16c4ed2.jsonl",
+      "fileMtime": 1770018535777,
+      "firstPrompt": "这个项目可以后台运行吗？这个项目可以在docker运行吗？需要改动很多东西吗？只回答我，不改代码。",
+      "summary": "Backend Deployment: Docker and Background Run",
+      "messageCount": 4,
+      "created": "2026-01-04T06:46:17.150Z",
+      "modified": "2026-01-04T06:47:31.911Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "edf60682-483c-412e-9891-b5b963028d9c",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/edf60682-483c-412e-9891-b5b963028d9c.jsonl",
+      "fileMtime": 1770018537806,
+      "firstPrompt": "这个项目部署在哪个平台可以按需收费？性价比比较高？比较容易部署？前后端可以分开部署。只回答我，不改代码。",
+      "summary": "Railway deployment guide for full-stack project",
+      "messageCount": 6,
+      "created": "2026-01-04T06:30:31.529Z",
+      "modified": "2026-01-04T06:34:07.418Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "1f4b0769-8bd9-4c7e-bb33-5341c9bf3d82",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/1f4b0769-8bd9-4c7e-bb33-5341c9bf3d82.jsonl",
+      "fileMtime": 1770018539172,
+      "firstPrompt": "\"⏺ 有几个实用方案，从简单到专业：    方案1：创建macOS应用（最简单）    使用Automator或Platypus把启动脚本打包成.app，双击启动：    优点：   - ✅ 图标放在Dock/桌面，双击启动   - ✅ 不需要额外安装软件（Automator系统自带）    缺点：   - ❌ 关闭需要手动kill进程   - ❌ 不方便查看运行状态    方案2：菜单栏控制（推…",
+      "summary": "macOS App Launcher: Web Control Panel Setup",
+      "messageCount": 19,
+      "created": "2026-01-04T07:00:45.369Z",
+      "modified": "2026-01-04T07:52:45.340Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "5b576e25-3cfd-4cfd-94d7-e127682b0bcf",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/5b576e25-3cfd-4cfd-94d7-e127682b0bcf.jsonl",
+      "fileMtime": 1770018540332,
+      "firstPrompt": "我这个项目可以在docker运行吗？会影响生成音频速度吗？只回答我，不操作代码",
+      "summary": "Mac TTS项目Docker可行性和UI控制方案",
+      "messageCount": 12,
+      "created": "2026-01-04T06:49:31.458Z",
+      "modified": "2026-01-04T07:00:12.174Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "b9315806-eab0-42a8-9d83-677970f14ce8",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-index-TTS2/b9315806-eab0-42a8-9d83-677970f14ce8.jsonl",
+      "fileMtime": 1770018541556,
+      "firstPrompt": "重新启动前端，后端",
+      "summary": "Frontend and backend restart successful",
+      "messageCount": 20,
+      "created": "2026-01-04T06:21:22.083Z",
+      "modified": "2026-01-04T06:28:39.591Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/index-TTS2",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "/Users/funnyliu/Documents/index-TTS2"
+}

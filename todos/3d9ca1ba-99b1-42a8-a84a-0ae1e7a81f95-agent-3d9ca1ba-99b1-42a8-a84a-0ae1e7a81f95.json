@@ -1,0 +1,27 @@
+[
+  {
+    "content": "检查代码中 MemberLevel 引用错误",
+    "status": "completed",
+    "activeForm": "检查代码中 MemberLevel 引用错误"
+  },
+  {
+    "content": "修复 MemberLevel 导入问题",
+    "status": "completed",
+    "activeForm": "修复 MemberLevel 导入问题"
+  },
+  {
+    "content": "提交代码到 dev 分支",
+    "status": "completed",
+    "activeForm": "提交代码到 dev 分支"
+  },
+  {
+    "content": "本地启动开发服务器",
+    "status": "completed",
+    "activeForm": "本地启动开发服务器"
+  },
+  {
+    "content": "在浏览器中手动测试验证修复",
+    "status": "pending",
+    "activeForm": "在浏览器中手动测试验证修复"
+  }
+]

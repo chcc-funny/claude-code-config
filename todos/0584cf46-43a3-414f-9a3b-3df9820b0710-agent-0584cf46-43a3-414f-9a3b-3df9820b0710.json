@@ -1,0 +1,17 @@
+[
+  {
+    "content": "通过 Chrome Remote Desktop 打开文本编辑器",
+    "status": "completed",
+    "activeForm": "正在打开文本编辑器"
+  },
+  {
+    "content": "在文本编辑器中写入两句话",
+    "status": "in_progress",
+    "activeForm": "正在写入内容"
+  },
+  {
+    "content": "将文件保存到桌面",
+    "status": "pending",
+    "activeForm": "正在保存到桌面"
+  }
+]

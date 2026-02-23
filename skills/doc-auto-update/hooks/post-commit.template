@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# Git post-commit hook for doc-auto-update skill
+# 此 hook 在每次 git commit 后自动运行
+
+# 获取最新提交的 hash
+COMMIT_HASH=$(git rev-parse HEAD)
+
+# 调用 Claude Code 触发 doc-auto-update skill
+# 使用后台模式,避免阻塞 git commit 流程
+claude "请使用 doc-auto-update skill 分析最新的提交 ${COMMIT_HASH}" &
+
+# 立即返回,不等待 Claude 响应
+exit 0

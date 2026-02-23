@@ -1,0 +1,27 @@
+[
+  {
+    "content": "填写连续剧表单参数",
+    "status": "completed",
+    "activeForm": "正在填写连续剧表单参数"
+  },
+  {
+    "content": "生成第一集并观察模板系统行为",
+    "status": "completed",
+    "activeForm": "正在生成第一集并观察模板系统行为"
+  },
+  {
+    "content": "查看浏览器控制台日志",
+    "status": "completed",
+    "activeForm": "正在查看浏览器控制台日志"
+  },
+  {
+    "content": "分析并修复模板保存bug (invalid _id)",
+    "status": "completed",
+    "activeForm": "正在分析并修复模板保存bug"
+  },
+  {
+    "content": "测试模板复用（生成第二集）",
+    "status": "pending",
+    "activeForm": "正在测试模板复用（生成第二集）"
+  }
+]

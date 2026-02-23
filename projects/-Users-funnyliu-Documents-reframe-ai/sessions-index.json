@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "73f7ea1b-326e-436c-9e5f-e5447826d339",
+      "fullPath": "/Users/funnyliu/.claude/projects/-Users-funnyliu-Documents-reframe-ai/73f7ea1b-326e-436c-9e5f-e5447826d339.jsonl",
+      "fileMtime": 1770202915479,
+      "firstPrompt": "pull https://github.com/chcc-funny/reframe-ai",
+      "summary": "Clone GitHub reframe-ai repo successfully",
+      "messageCount": 4,
+      "created": "2026-01-06T14:41:26.391Z",
+      "modified": "2026-01-06T14:42:55.915Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/funnyliu/Documents/reframe-ai",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "/Users/funnyliu/Documents/reframe-ai"
+}

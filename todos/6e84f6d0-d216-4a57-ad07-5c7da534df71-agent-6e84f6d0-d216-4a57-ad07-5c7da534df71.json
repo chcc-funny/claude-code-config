@@ -1,0 +1,22 @@
+[
+  {
+    "content": "检查 uniCloud 跨域配置",
+    "status": "completed",
+    "activeForm": "检查 uniCloud 跨域配置"
+  },
+  {
+    "content": "确认云函数 URL 化配置",
+    "status": "in_progress",
+    "activeForm": "确认云函数 URL 化配置"
+  },
+  {
+    "content": "验证 API 密钥配置",
+    "status": "pending",
+    "activeForm": "验证 API 密钥配置"
+  },
+  {
+    "content": "检查数据库权限",
+    "status": "pending",
+    "activeForm": "检查数据库权限"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "content": "创建 uniCloud 项目结构和目录",
+    "status": "pending",
+    "activeForm": "创建 uniCloud 项目结构和目录中"
+  },
+  {
+    "content": "设计并创建云数据库表结构",
+    "status": "pending",
+    "activeForm": "设计并创建云数据库表结构中"
+  },
+  {
+    "content": "实现 user-auth 云函数（用户认证）",
+    "status": "pending",
+    "activeForm": "实现 user-auth 云函数中"
+  },
+  {
+    "content": "实现 task-manager 云函数（任务管理）",
+    "status": "pending",
+    "activeForm": "实现 task-manager 云函数中"
+  },
+  {
+    "content": "实现 template-manager 云函数（模板管理）",
+    "status": "pending",
+    "activeForm": "实现 template-manager 云函数中"
+  },
+  {
+    "content": "实现 task-generator 云函数（任务生成）",
+    "status": "pending",
+    "activeForm": "实现 task-generator 云函数中"
+  },
+  {
+    "content": "实现 statistics-calculator 云函数（统计计算）",
+    "status": "pending",
+    "activeForm": "实现 statistics-calculator 云函数中"
+  },
+  {
+    "content": "实现 notification-sender 云函数（消息推送）",
+    "status": "pending",
+    "activeForm": "实现 notification-sender 云函数中"
+  },
+  {
+    "content": "实现 task-reminder 云函数（任务提醒）",
+    "status": "pending",
+    "activeForm": "实现 task-reminder 云函数中"
+  },
+  {
+    "content": "更新迁移升级计划文档的完成状态",
+    "status": "pending",
+    "activeForm": "更新迁移升级计划文档中"
+  }
+]

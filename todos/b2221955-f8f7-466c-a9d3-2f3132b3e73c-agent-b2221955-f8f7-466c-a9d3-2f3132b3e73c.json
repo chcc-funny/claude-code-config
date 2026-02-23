@@ -1,0 +1,12 @@
+[
+  {
+    "content": "修复wetext库的Python 3.9兼容性问题",
+    "status": "completed",
+    "activeForm": "修复wetext库的Python 3.9兼容性问题"
+  },
+  {
+    "content": "重新测试TTS生成功能",
+    "status": "in_progress",
+    "activeForm": "重新测试TTS生成功能"
+  }
+]
