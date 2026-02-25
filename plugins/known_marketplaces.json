@@ -5,7 +5,7 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/Users/funnyliu/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-02-23T09:49:07.432Z"
+    "lastUpdated": "2026-02-25T13:38:20.107Z"
   },
   "claude-code-plugins": {
     "source": {
@@ -13,6 +13,6 @@
       "repo": "anthropics/claude-code"
     },
     "installLocation": "/Users/funnyliu/.claude/plugins/marketplaces/claude-code-plugins",
-    "lastUpdated": "2026-02-23T08:55:55.194Z"
+    "lastUpdated": "2026-02-25T13:33:31.310Z"
   }
 }
